@@ -1,3 +1,18 @@
-backend: 
+backend:
   name: github
   repo: ceylonwoodworksofficial/Ceylon-Wood-Works
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site_settings"
+    label: "Site Content"
+    files:
+      - name: "site_data"
+        label: "Site Data"
+        file: "site-data.json"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Description", name: "description", widget: "text" }
