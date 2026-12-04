@@ -1,0 +1,5 @@
+backend:
+  name: turbo-github # or turbo-gitlab
+  turbo_site_id: your-site-id
+  branch: main # optional; overrides the branch on the site row
+  deploy_status: false # optional; turbo-github only
